@@ -40,7 +40,7 @@ http && ip.addr == 102.67.99.50
 - Use a double equals sign: `==`.
 - Type it in the display filter bar, not in the Find box.
 - `http` shows nothing for HTTPS traffic. Use `tls` instead.
-
+![](Wiresharkjpg)
 ## Key takeaway
 
 You can't spot abnormal traffic without knowing what normal traffic looks like, and filters let you narrow thousands of packets down to the suspicious ones.
